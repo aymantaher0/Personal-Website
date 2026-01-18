@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programs & Courses - Ayman Taher</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts - Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="site-header">
+        <div class="container-fluid">
+            <nav class="navbar-custom">
+                <a href="index.html" class="logo">
+                    <span class="logo-text">Ayman<span class="accent">.</span></span>
+                </a>
+
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <i class="bi bi-grid-3x3-gap"></i>
+                </button>
+
+                <a href="contact.html" class="btn-cta">
+                    Book a Consultation
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Full Screen Menu Overlay -->
+    <div class="menu-overlay" id="menuOverlay">
+        <button class="menu-close" id="menuClose" aria-label="Close menu">
+            <i class="bi bi-x-lg"></i>
+        </button>
+
+        <nav class="overlay-nav">
+            <ul class="overlay-menu">
+                <li><a href="index.html" class="overlay-link">Home</a></li>
+                <li><a href="about.html" class="overlay-link">About</a></li>
+                <li><a href="projects.html" class="overlay-link">Projects</a></li>
+                <li><a href="index.html#services" class="overlay-link">Services</a></li>
+                <li><a href="programs.html" class="overlay-link">Academy</a></li>
+                <li><a href="blogs.html" class="overlay-link">Blogs & News</a></li>
+                <li><a href="contact.html" class="overlay-link">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="overlay-footer">
+            <div class="social-links">
+                <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                <a href="#" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Programs Hero Section -->
+    <section class="programs-hero">
+        <div class="container">
+            <h1>Programs & Courses</h1>
+            <p class="hero-subtitle">
+                Master UX design with comprehensive courses designed for beginners and professionals. Learn from real-world projects and industry best practices.
+            </p>
+        </div>
+    </section>
+
+    <!-- Programs Grid Section -->
+    <section class="programs-grid">
+        <div class="container">
+            <div class="row g-4">
+
+                <!-- Course 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="course-card">
+                        <span class="course-category">UX Design</span>
+                        <div class="course-icon">
+                            <i class="bi bi-pencil-square"></i>
+                        </div>
+                        <h3 class="course-title">UX Design Fundamentals</h3>
+                        <p class="service-description">
+                            Learn the core principles of user experience design, from research to prototyping and testing.
+                        </p>
+                        <div class="course-meta">
+                            <span class="course-meta-item">
+                                <i class="bi bi-signal"></i> Beginner
+                            </span>
+                            <span class="course-meta-item">
+                                <i class="bi bi-clock"></i> 8 weeks
+                            </span>
+                        </div>
+                        <a href="#" class="btn-primary mt-lg">Enroll Now</a>
+                    </div>
+                </div>
+
+                <!-- Course 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="course-card">
+                        <span class="course-category">UI Design</span>
+                        <div class="course-icon">
+                            <i class="bi bi-brush"></i>
+                        </div>
+                        <h3 class="course-title">Advanced UI Design</h3>
+                        <p class="service-description">
+                            Master interface design with advanced techniques in visual hierarchy, typography, and color theory.
+                        </p>
+                        <div class="course-meta">
+                            <span class="course-meta-item">
+                                <i class="bi bi-signal"></i> Intermediate
+                            </span>
+                            <span class="course-meta-item">
+                                <i class="bi bi-clock"></i> 6 weeks
+                            </span>
+                        </div>
+                        <a href="#" class="btn-primary mt-lg">Enroll Now</a>
+                    </div>
+                </div>
+
+                <!-- Course 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="course-card">
+                        <span class="course-category">Research</span>
+                        <div class="course-icon">
+                            <i class="bi bi-search"></i>
+                        </div>
+                        <h3 class="course-title">User Research Methods</h3>
+                        <p class="service-description">
+                            Comprehensive guide to user research methodologies, from interviews to usability testing.
+                        </p>
+                        <div class="course-meta">
+                            <span class="course-meta-item">
+                                <i class="bi bi-signal"></i> Intermediate
+                            </span>
+                            <span class="course-meta-item">
+                                <i class="bi bi-clock"></i> 5 weeks
+                            </span>
+                        </div>
+                        <a href="#" class="btn-primary mt-lg">Enroll Now</a>
+                    </div>
+                </div>
+
+                <!-- Course 4 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="course-card">
+                        <span class="course-category">Prototyping</span>
+                        <div class="course-icon">
+                            <i class="bi bi-layers"></i>
+                        </div>
+                        <h3 class="course-title">Prototyping & Interaction Design</h3>
+                        <p class="service-description">
+                            Learn to create interactive prototypes using industry-standard tools and best practices.
+                        </p>
+                        <div class="course-meta">
+                            <span class="course-meta-item">
+                                <i class="bi bi-signal"></i> Advanced
+                            </span>
+                            <span class="course-meta-item">
+                                <i class="bi bi-clock"></i> 6 weeks
+                            </span>
+                        </div>
+                        <a href="#" class="btn-primary mt-lg">Enroll Now</a>
+                    </div>
+                </div>
+
+                <!-- Course 5 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="course-card">
+                        <span class="course-category">Design Systems</span>
+                        <div class="course-icon">
+                            <i class="bi bi-grid-3x3-gap"></i>
+                        </div>
+                        <h3 class="course-title">Building Design Systems</h3>
+                        <p class="service-description">
+                            Create scalable design systems with component libraries, tokens, and comprehensive guidelines.
+                        </p>
+                        <div class="course-meta">
+                            <span class="course-meta-item">
+                                <i class="bi bi-signal"></i> Advanced
+                            </span>
+                            <span class="course-meta-item">
+                                <i class="bi bi-clock"></i> 7 weeks
+                            </span>
+                        </div>
+                        <a href="#" class="btn-primary mt-lg">Enroll Now</a>
+                    </div>
+                </div>
+
+                <!-- Course 6 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="course-card">
+                        <span class="course-category">Mobile Design</span>
+                        <div class="course-icon">
+                            <i class="bi bi-phone"></i>
+                        </div>
+                        <h3 class="course-title">Mobile App Design</h3>
+                        <p class="service-description">
+                            Design beautiful and functional mobile applications for iOS and Android platforms.
+                        </p>
+                        <div class="course-meta">
+                            <span class="course-meta-item">
+                                <i class="bi bi-signal"></i> Intermediate
+                            </span>
+                            <span class="course-meta-item">
+                                <i class="bi bi-clock"></i> 6 weeks
+                            </span>
+                        </div>
+                        <a href="#" class="btn-primary mt-lg">Enroll Now</a>
+                    </div>
+                </div>
+
+                <!-- Course 7 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="course-card">
+                        <span class="course-category">Strategy</span>
+                        <div class="course-icon">
+                            <i class="bi bi-lightbulb"></i>
+                        </div>
+                        <h3 class="course-title">UX Strategy & Leadership</h3>
+                        <p class="service-description">
+                            Lead design teams and develop strategic UX initiatives that drive business value.
+                        </p>
+                        <div class="course-meta">
+                            <span class="course-meta-item">
+                                <i class="bi bi-signal"></i> Advanced
+                            </span>
+                            <span class="course-meta-item">
+                                <i class="bi bi-clock"></i> 8 weeks
+                            </span>
+                        </div>
+                        <a href="#" class="btn-primary mt-lg">Enroll Now</a>
+                    </div>
+                </div>
+
+                <!-- Course 8 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="course-card">
+                        <span class="course-category">Accessibility</span>
+                        <div class="course-icon">
+                            <i class="bi bi-universal-access"></i>
+                        </div>
+                        <h3 class="course-title">Accessible Design</h3>
+                        <p class="service-description">
+                            Create inclusive digital experiences that work for everyone, regardless of ability.
+                        </p>
+                        <div class="course-meta">
+                            <span class="course-meta-item">
+                                <i class="bi bi-signal"></i> Intermediate
+                            </span>
+                            <span class="course-meta-item">
+                                <i class="bi bi-clock"></i> 5 weeks
+                            </span>
+                        </div>
+                        <a href="#" class="btn-primary mt-lg">Enroll Now</a>
+                    </div>
+                </div>
+
+                <!-- Course 9 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="course-card">
+                        <span class="course-category">Portfolio</span>
+                        <div class="course-icon">
+                            <i class="bi bi-briefcase"></i>
+                        </div>
+                        <h3 class="course-title">UX Portfolio Development</h3>
+                        <p class="service-description">
+                            Build a compelling portfolio that showcases your skills and lands your dream UX job.
+                        </p>
+                        <div class="course-meta">
+                            <span class="course-meta-item">
+                                <i class="bi bi-signal"></i> Beginner
+                            </span>
+                            <span class="course-meta-item">
+                                <i class="bi bi-clock"></i> 4 weeks
+                            </span>
+                        </div>
+                        <a href="#" class="btn-primary mt-lg">Enroll Now</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="footer-brand">
+                        <a href="index.html" class="footer-logo">
+                            <span class="logo-text">Ayman<span class="accent">.</span></span>
+                        </a>
+                        <p class="footer-description">
+                            Creating exceptional digital experiences through user-centered design.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="programs.html">Academy</a></li>
+                        <li><a href="blogs.html">Blogs</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-4">
+                    <h4 class="footer-title">Connect</h4>
+                    <div class="footer-social">
+                        <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="copyright">
+                    &copy; 2026 Ayman Taher. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>

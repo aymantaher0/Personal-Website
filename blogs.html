@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blogs & Resources - Ayman Taher</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts - Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="site-header">
+        <div class="container-fluid">
+            <nav class="navbar-custom">
+                <a href="index.html" class="logo">
+                    <span class="logo-text">Ayman<span class="accent">.</span></span>
+                </a>
+
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <i class="bi bi-grid-3x3-gap"></i>
+                </button>
+
+                <a href="contact.html" class="btn-cta">
+                    Book a Consultation
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Full Screen Menu Overlay -->
+    <div class="menu-overlay" id="menuOverlay">
+        <button class="menu-close" id="menuClose" aria-label="Close menu">
+            <i class="bi bi-x-lg"></i>
+        </button>
+
+        <nav class="overlay-nav">
+            <ul class="overlay-menu">
+                <li><a href="index.html" class="overlay-link">Home</a></li>
+                <li><a href="about.html" class="overlay-link">About</a></li>
+                <li><a href="projects.html" class="overlay-link">Projects</a></li>
+                <li><a href="index.html#services" class="overlay-link">Services</a></li>
+                <li><a href="programs.html" class="overlay-link">Academy</a></li>
+                <li><a href="blogs.html" class="overlay-link">Blogs & News</a></li>
+                <li><a href="contact.html" class="overlay-link">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="overlay-footer">
+            <div class="social-links">
+                <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                <a href="#" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Blogs Hero Section -->
+    <section class="blogs-hero">
+        <div class="container">
+            <h1>Blogs & Resources</h1>
+            <p class="hero-subtitle">
+                Insights, tutorials, and resources about UX design, user research, and digital product development.
+            </p>
+        </div>
+    </section>
+
+    <!-- Content Tabs -->
+    <section class="py-4">
+        <div class="container">
+            <div class="content-tabs">
+                <button class="tab-btn active" data-tab="blogs-tab">Blogs</button>
+                <button class="tab-btn" data-tab="resources-tab">Resources</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blogs Tab Content -->
+    <section class="py-4">
+        <div class="container">
+            <div id="blogs-tab" class="tab-content active">
+                <div class="row g-4">
+
+                    <!-- Blog 1 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="blog-card">
+                            <div class="blog-image">
+                                <div class="image-placeholder">
+                                    <i class="bi bi-image"></i>
+                                </div>
+                            </div>
+                            <div class="blog-content">
+                                <h3 class="blog-title">The Future of UX Design in 2026</h3>
+                                <p class="blog-excerpt">
+                                    Explore emerging trends and technologies shaping the future of user experience design.
+                                </p>
+                                <a href="blog-detail.html" class="read-more">
+                                    Read More <i class="bi bi-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Blog 2 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="blog-card">
+                            <div class="blog-image">
+                                <div class="image-placeholder">
+                                    <i class="bi bi-image"></i>
+                                </div>
+                            </div>
+                            <div class="blog-content">
+                                <h3 class="blog-title">User Research Best Practices</h3>
+                                <p class="blog-excerpt">
+                                    A comprehensive guide to conducting effective user research for better design decisions.
+                                </p>
+                                <a href="blog-detail.html" class="read-more">
+                                    Read More <i class="bi bi-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Blog 3 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="blog-card">
+                            <div class="blog-image">
+                                <div class="image-placeholder">
+                                    <i class="bi bi-image"></i>
+                                </div>
+                            </div>
+                            <div class="blog-content">
+                                <h3 class="blog-title">Building Scalable Design Systems</h3>
+                                <p class="blog-excerpt">
+                                    Learn how to create and maintain design systems that scale with your organization.
+                                </p>
+                                <a href="blog-detail.html" class="read-more">
+                                    Read More <i class="bi bi-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Blog 4 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="blog-card">
+                            <div class="blog-image">
+                                <div class="image-placeholder">
+                                    <i class="bi bi-image"></i>
+                                </div>
+                            </div>
+                            <div class="blog-content">
+                                <h3 class="blog-title">Mobile-First Design Strategy</h3>
+                                <p class="blog-excerpt">
+                                    Why mobile-first approach is essential for modern digital products and how to implement it.
+                                </p>
+                                <a href="blog-detail.html" class="read-more">
+                                    Read More <i class="bi bi-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Blog 5 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="blog-card">
+                            <div class="blog-image">
+                                <div class="image-placeholder">
+                                    <i class="bi bi-image"></i>
+                                </div>
+                            </div>
+                            <div class="blog-content">
+                                <h3 class="blog-title">Accessibility in Digital Design</h3>
+                                <p class="blog-excerpt">
+                                    Essential accessibility principles every designer should know to create inclusive experiences.
+                                </p>
+                                <a href="blog-detail.html" class="read-more">
+                                    Read More <i class="bi bi-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Blog 6 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="blog-card">
+                            <div class="blog-image">
+                                <div class="image-placeholder">
+                                    <i class="bi bi-image"></i>
+                                </div>
+                            </div>
+                            <div class="blog-content">
+                                <h3 class="blog-title">Data-Driven Design Decisions</h3>
+                                <p class="blog-excerpt">
+                                    How to leverage analytics and user data to make informed design decisions.
+                                </p>
+                                <a href="blog-detail.html" class="read-more">
+                                    Read More <i class="bi bi-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Blog 7 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="blog-card">
+                            <div class="blog-image">
+                                <div class="image-placeholder">
+                                    <i class="bi bi-image"></i>
+                                </div>
+                            </div>
+                            <div class="blog-content">
+                                <h3 class="blog-title">The Art of Prototyping</h3>
+                                <p class="blog-excerpt">
+                                    Master the skills of creating effective prototypes that communicate design ideas clearly.
+                                </p>
+                                <a href="blog-detail.html" class="read-more">
+                                    Read More <i class="bi bi-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Blog 8 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="blog-card">
+                            <div class="blog-image">
+                                <div class="image-placeholder">
+                                    <i class="bi bi-image"></i>
+                                </div>
+                            </div>
+                            <div class="blog-content">
+                                <h3 class="blog-title">Color Theory for Digital Designers</h3>
+                                <p class="blog-excerpt">
+                                    Understanding color psychology and creating effective color palettes for digital products.
+                                </p>
+                                <a href="blog-detail.html" class="read-more">
+                                    Read More <i class="bi bi-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Blog 9 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="blog-card">
+                            <div class="blog-image">
+                                <div class="image-placeholder">
+                                    <i class="bi bi-image"></i>
+                                </div>
+                            </div>
+                            <div class="blog-content">
+                                <h3 class="blog-title">UX Writing: Crafting Clear Copy</h3>
+                                <p class="blog-excerpt">
+                                    Best practices for writing clear, concise, and user-friendly copy for digital interfaces.
+                                </p>
+                                <a href="blog-detail.html" class="read-more">
+                                    Read More <i class="bi bi-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Resources Tab Content -->
+            <div id="resources-tab" class="tab-content">
+                <div class="row g-4">
+
+                    <!-- Resource 1 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="blog-card">
+                            <div class="blog-image">
+                                <div class="image-placeholder">
+                                    <i class="bi bi-file-earmark-pdf"></i>
+                                </div>
+                            </div>
+                            <div class="blog-content">
+                                <h3 class="blog-title">UX Design Checklist</h3>
+                                <p class="blog-excerpt">
+                                    A comprehensive checklist covering all aspects of the UX design process.
+                                </p>
+                                <a href="#" class="read-more">
+                                    Download <i class="bi bi-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Resource 2 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="blog-card">
+                            <div class="blog-image">
+                                <div class="image-placeholder">
+                                    <i class="bi bi-file-earmark-pdf"></i>
+                                </div>
+                            </div>
+                            <div class="blog-content">
+                                <h3 class="blog-title">Wireframe Templates Pack</h3>
+                                <p class="blog-excerpt">
+                                    Ready-to-use wireframe templates for common UI patterns and layouts.
+                                </p>
+                                <a href="#" class="read-more">
+                                    Download <i class="bi bi-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Resource 3 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="blog-card">
+                            <div class="blog-image">
+                                <div class="image-placeholder">
+                                    <i class="bi bi-file-earmark-pdf"></i>
+                                </div>
+                            </div>
+                            <div class="blog-content">
+                                <h3 class="blog-title">User Research Template Kit</h3>
+                                <p class="blog-excerpt">
+                                    Templates for conducting user interviews, surveys, and usability tests.
+                                </p>
+                                <a href="#" class="read-more">
+                                    Download <i class="bi bi-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Resource 4 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="blog-card">
+                            <div class="blog-image">
+                                <div class="image-placeholder">
+                                    <i class="bi bi-file-earmark-pdf"></i>
+                                </div>
+                            </div>
+                            <div class="blog-content">
+                                <h3 class="blog-title">Design System Starter</h3>
+                                <p class="blog-excerpt">
+                                    A foundational design system template to kickstart your projects.
+                                </p>
+                                <a href="#" class="read-more">
+                                    Download <i class="bi bi-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Resource 5 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="blog-card">
+                            <div class="blog-image">
+                                <div class="image-placeholder">
+                                    <i class="bi bi-file-earmark-pdf"></i>
+                                </div>
+                            </div>
+                            <div class="blog-content">
+                                <h3 class="blog-title">Accessibility Guidelines</h3>
+                                <p class="blog-excerpt">
+                                    Complete guide to WCAG standards and accessible design principles.
+                                </p>
+                                <a href="#" class="read-more">
+                                    Download <i class="bi bi-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Resource 6 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="blog-card">
+                            <div class="blog-image">
+                                <div class="image-placeholder">
+                                    <i class="bi bi-file-earmark-pdf"></i>
+                                </div>
+                            </div>
+                            <div class="blog-content">
+                                <h3 class="blog-title">UI Component Library</h3>
+                                <p class="blog-excerpt">
+                                    Collection of reusable UI components and patterns for rapid prototyping.
+                                </p>
+                                <a href="#" class="read-more">
+                                    Download <i class="bi bi-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="footer-brand">
+                        <a href="index.html" class="footer-logo">
+                            <span class="logo-text">Ayman<span class="accent">.</span></span>
+                        </a>
+                        <p class="footer-description">
+                            Creating exceptional digital experiences through user-centered design.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="programs.html">Academy</a></li>
+                        <li><a href="blogs.html">Blogs</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-4">
+                    <h4 class="footer-title">Connect</h4>
+                    <div class="footer-social">
+                        <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="copyright">
+                    &copy; 2026 Ayman Taher. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>

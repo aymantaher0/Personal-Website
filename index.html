@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayman Taher - UX Designer & Consultant</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts - Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="site-header">
+        <div class="container-fluid">
+            <nav class="navbar-custom">
+                <a href="index.html" class="logo">
+                    <span class="logo-text">Ayman<span class="accent">.</span></span>
+                </a>
+
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <i class="bi bi-grid-3x3-gap"></i>
+                </button>
+
+                <a href="#contact" class="btn-cta">
+                    Book a Consultation
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Full Screen Menu Overlay -->
+    <div class="menu-overlay" id="menuOverlay">
+        <button class="menu-close" id="menuClose" aria-label="Close menu">
+            <i class="bi bi-x-lg"></i>
+        </button>
+
+        <nav class="overlay-nav">
+            <ul class="overlay-menu">
+                <li><a href="index.html" class="overlay-link">Home</a></li>
+                <li><a href="about.html" class="overlay-link">About</a></li>
+                <li><a href="projects.html" class="overlay-link">Projects</a></li>
+                <li><a href="#services" class="overlay-link">Services</a></li>
+                <li><a href="programs.html" class="overlay-link">Academy</a></li>
+                <li><a href="blogs.html" class="overlay-link">Blogs & News</a></li>
+                <li><a href="contact.html" class="overlay-link">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="overlay-footer">
+            <div class="social-links">
+                <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                <a href="#" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="gradient-bg"></div>
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <div class="hero-content">
+                        <h1 class="hero-title">
+                            Hi, I'm <span class="accent-text">Ayman Taher</span>
+                        </h1>
+                        <p class="hero-subtitle">
+                            UX Designer & Consultant helping businesses create exceptional digital experiences through design thinking and user-centered solutions.
+                        </p>
+                        <div class="hero-cta">
+                            <a href="#contact" class="btn-primary">Start a New Project</a>
+                            <a href="contact.html" class="btn-secondary">Book Appointment</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    <div class="hero-image-card">
+                        <div class="image-placeholder">
+                            <i class="bi bi-person-circle"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Metrics Section -->
+    <section class="metrics-section">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="metric-card">
+                        <div class="metric-icon">
+                            <i class="bi bi-file-earmark-text"></i>
+                        </div>
+                        <h3 class="metric-number">+10K</h3>
+                        <p class="metric-label">Templates Created</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="metric-card">
+                        <div class="metric-icon">
+                            <i class="bi bi-people"></i>
+                        </div>
+                        <h3 class="metric-number">+10K</h3>
+                        <p class="metric-label">Active Users</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="metric-card">
+                        <div class="metric-icon">
+                            <i class="bi bi-briefcase"></i>
+                        </div>
+                        <h3 class="metric-number">+10K</h3>
+                        <p class="metric-label">Projects Delivered</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Logos Section -->
+    <section class="clients-section">
+        <div class="container">
+            <h2 class="section-title text-center">Trusted by Leading Companies</h2>
+            <div class="client-logos">
+                <div class="client-logo">Company 1</div>
+                <div class="client-logo">Company 2</div>
+                <div class="client-logo">Company 3</div>
+                <div class="client-logo">Company 4</div>
+                <div class="client-logo">Company 5</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Case Studies Section -->
+    <section class="case-studies-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Case Studies</h2>
+                <a href="projects.html" class="view-all-link">View All Projects <i class="bi bi-arrow-right"></i></a>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="case-study-card">
+                        <div class="case-study-image">
+                            <div class="image-placeholder">
+                                <i class="bi bi-image"></i>
+                            </div>
+                        </div>
+                        <div class="case-study-content">
+                            <span class="case-study-tag">UX Design</span>
+                            <h3 class="case-study-title">E-Commerce Platform Redesign</h3>
+                            <p class="case-study-description">
+                                Complete redesign of a leading e-commerce platform, improving user experience and increasing conversion rates by 45%.
+                            </p>
+                            <a href="projects.html" class="btn-link">
+                                View Case Study <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="case-study-card">
+                        <div class="case-study-image">
+                            <div class="image-placeholder">
+                                <i class="bi bi-image"></i>
+                            </div>
+                        </div>
+                        <div class="case-study-content">
+                            <span class="case-study-tag">Mobile App</span>
+                            <h3 class="case-study-title">Healthcare Mobile Application</h3>
+                            <p class="case-study-description">
+                                Designed an intuitive healthcare app that connects patients with doctors, improving accessibility and user satisfaction.
+                            </p>
+                            <a href="projects.html" class="btn-link">
+                                View Case Study <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="case-study-card">
+                        <div class="case-study-image">
+                            <div class="image-placeholder">
+                                <i class="bi bi-image"></i>
+                            </div>
+                        </div>
+                        <div class="case-study-content">
+                            <span class="case-study-tag">Web App</span>
+                            <h3 class="case-study-title">SaaS Dashboard Design</h3>
+                            <p class="case-study-description">
+                                Created a comprehensive dashboard for a SaaS product with advanced data visualization and user management.
+                            </p>
+                            <a href="projects.html" class="btn-link">
+                                View Case Study <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="case-study-card">
+                        <div class="case-study-image">
+                            <div class="image-placeholder">
+                                <i class="bi bi-image"></i>
+                            </div>
+                        </div>
+                        <div class="case-study-content">
+                            <span class="case-study-tag">Branding</span>
+                            <h3 class="case-study-title">Brand Identity System</h3>
+                            <p class="case-study-description">
+                                Developed a complete brand identity system including logo, colors, typography, and design guidelines.
+                            </p>
+                            <a href="projects.html" class="btn-link">
+                                View Case Study <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <h2 class="section-title text-center">Services</h2>
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="bi bi-palette"></i>
+                        </div>
+                        <h3 class="service-title">UX Design</h3>
+                        <p class="service-description">
+                            Creating user-centered designs that solve real problems and deliver exceptional digital experiences.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="bi bi-lightbulb"></i>
+                        </div>
+                        <h3 class="service-title">UX Consulting</h3>
+                        <p class="service-description">
+                            Strategic consulting to help businesses improve their digital products and user experience strategies.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="bi bi-book"></i>
+                        </div>
+                        <h3 class="service-title">UX Education</h3>
+                        <p class="service-description">
+                            Comprehensive training programs and workshops to help designers master UX principles and practices.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <h2 class="section-title text-center">What Clients Say</h2>
+
+            <div class="testimonials-slider" id="testimonialsSlider">
+                <div class="testimonial-track">
+                    <div class="testimonial-card active">
+                        <div class="testimonial-rating">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "Working with Ayman was an absolute pleasure. His attention to detail and user-centered approach helped us achieve a 40% increase in user engagement."
+                        </p>
+                        <div class="testimonial-author">
+                            <h4 class="author-name">Sarah Johnson</h4>
+                            <p class="author-role">CEO, TechCorp</p>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "Ayman's expertise in UX design transformed our product. His insights and strategic thinking were invaluable to our success."
+                        </p>
+                        <div class="testimonial-author">
+                            <h4 class="author-name">Michael Chen</h4>
+                            <p class="author-role">Product Manager, StartupXYZ</p>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "The UX training program was exceptional. Ayman's teaching style made complex concepts easy to understand and apply."
+                        </p>
+                        <div class="testimonial-author">
+                            <h4 class="author-name">Emily Rodriguez</h4>
+                            <p class="author-role">Lead Designer, Creative Agency</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="slider-controls">
+                    <button class="slider-btn prev" id="prevTestimonial" aria-label="Previous testimonial">
+                        <i class="bi bi-chevron-left"></i>
+                    </button>
+                    <div class="slider-dots" id="sliderDots"></div>
+                    <button class="slider-btn next" id="nextTestimonial" aria-label="Next testimonial">
+                        <i class="bi bi-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="footer-brand">
+                        <a href="index.html" class="footer-logo">
+                            <span class="logo-text">Ayman<span class="accent">.</span></span>
+                        </a>
+                        <p class="footer-description">
+                            Creating exceptional digital experiences through user-centered design.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="programs.html">Academy</a></li>
+                        <li><a href="blogs.html">Blogs</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-4">
+                    <h4 class="footer-title">Connect</h4>
+                    <div class="footer-social">
+                        <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="copyright">
+                    &copy; 2026 Ayman Taher. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>
