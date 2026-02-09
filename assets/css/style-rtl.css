@@ -1,0 +1,183 @@
+/*
+ * Future Transport Website - RTL Styles
+ * Arabic (Right-to-Left) version styles
+ */
+
+/* ===== RTL BASE STYLES ===== */
+body[dir="rtl"] {
+    direction: rtl;
+    text-align: right;
+}
+
+/* ===== RTL TOP BAR ===== */
+body[dir="rtl"] .top-bar .contact-info {
+    flex-direction: row-reverse;
+}
+
+body[dir="rtl"] .top-bar .contact-info i {
+    margin-right: 0;
+    margin-left: 5px;
+}
+
+body[dir="rtl"] .top-bar .social-links {
+    flex-direction: row-reverse;
+}
+
+/* ===== RTL NAVIGATION ===== */
+body[dir="rtl"] .navbar-nav {
+    flex-direction: row-reverse;
+}
+
+body[dir="rtl"] .navbar-nav .nav-link {
+    text-align: right;
+}
+
+body[dir="rtl"] .navbar-brand {
+    margin-right: 0;
+    margin-left: auto;
+}
+
+body[dir="rtl"] .navbar-toggler {
+    margin-left: 0;
+    margin-right: auto;
+}
+
+/* ===== RTL SECTION TITLE ===== */
+body[dir="rtl"] .section-title {
+    text-align: center;
+}
+
+body[dir="rtl"] .section-title.text-start {
+    text-align: right;
+}
+
+/* ===== RTL SERVICE CARDS ===== */
+body[dir="rtl"] .service-icon .icon-decoration {
+    right: auto;
+    left: -10px;
+}
+
+/* ===== RTL BLOG META ===== */
+body[dir="rtl"] .blog-meta span {
+    margin-right: 0;
+    margin-left: 20px;
+}
+
+body[dir="rtl"] .blog-meta i {
+    margin-right: 0;
+    margin-left: 5px;
+}
+
+body[dir="rtl"] .blog-detail-meta span {
+    margin-right: 0;
+    margin-left: 20px;
+}
+
+body[dir="rtl"] .blog-detail-meta i {
+    margin-right: 0;
+    margin-left: 5px;
+}
+
+/* ===== RTL BLOG QUOTE ===== */
+body[dir="rtl"] .blog-quote {
+    border-left: none;
+    border-right: 4px solid var(--primary-red);
+}
+
+/* ===== RTL LISTS ===== */
+body[dir="rtl"] .blog-detail-text ul,
+body[dir="rtl"] .blog-detail-text ol {
+    padding-left: 0;
+    padding-right: 30px;
+}
+
+/* ===== RTL SIDEBAR ===== */
+body[dir="rtl"] .sidebar-widget h4::after {
+    left: auto;
+    right: 0;
+}
+
+body[dir="rtl"] .recent-posts-list li a {
+    flex-direction: row-reverse;
+}
+
+body[dir="rtl"] .categories-list li a:hover {
+    padding-left: 0;
+    padding-right: 5px;
+}
+
+/* ===== RTL TAGS ===== */
+body[dir="rtl"] .blog-tags .badge {
+    margin-right: 0;
+    margin-left: 8px;
+}
+
+body[dir="rtl"] .blog-share .btn {
+    margin-right: 0;
+    margin-left: 10px;
+}
+
+/* ===== RTL PAGINATION ===== */
+body[dir="rtl"] .pagination {
+    flex-direction: row-reverse;
+}
+
+/* ===== RTL BREADCRUMB ===== */
+body[dir="rtl"] .breadcrumb {
+    flex-direction: row-reverse;
+}
+
+body[dir="rtl"] .breadcrumb-item + .breadcrumb-item::before {
+    float: right;
+    padding-right: 0;
+    padding-left: 0.5rem;
+}
+
+/* ===== RTL CONTACT FEATURES ===== */
+body[dir="rtl"] .feature-item {
+    flex-direction: row-reverse;
+}
+
+body[dir="rtl"] .feature-item i {
+    margin-right: 0;
+    margin-left: 20px;
+}
+
+/* ===== RTL FOOTER ===== */
+body[dir="rtl"] .footer-content h5::after {
+    left: auto;
+    right: 0;
+}
+
+body[dir="rtl"] .footer-content ul li i {
+    margin-right: 0;
+    margin-left: 10px;
+}
+
+body[dir="rtl"] .footer-social {
+    flex-direction: row-reverse;
+}
+
+/* ===== RTL NAVBAR UNDERLINE ===== */
+body[dir="rtl"] .navbar-nav .nav-link::after {
+    left: auto;
+    right: 50%;
+    transform: translateX(50%);
+}
+
+/* ===== RTL TRANSPORT GALLERY ===== */
+body[dir="rtl"] .transport-gallery-item {
+    direction: ltr;
+}
+
+/* ===== RTL RESPONSIVE ADJUSTMENTS ===== */
+@media (max-width: 768px) {
+    body[dir="rtl"] .feature-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    body[dir="rtl"] .feature-item i {
+        margin-left: 0;
+    }
+}
